@@ -1,0 +1,14 @@
+/* Estilos globales y reseteo */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+
+.navbar { background: #2c3e50; color: white; display: flex; justify-content: space-between; padding: 15px; }
+.links { display: flex; list-style: none; gap: 15px; }
+.links a { color: #ecf0f1; text-decoration: none; }
+
+/* El Flexbox pone el contenido y el Aside uno al lado del otro */
+.contenedor-cuerpo { display: flex; gap: 20px; padding: 20px; min-height: 70vh; }
+
+.zona-contenido { flex: 3; } /* El contenido principal es más ancho */
+.barra-lateral { flex: 1; background: #f4f4f4; padding: 15px; border-radius: 8px; border: 1px solid #ccc; }
+
+.footer { background: #2c3e50; color: white; text-align: center; padding: 20px; margin-top: 20px; }
